@@ -1,0 +1,10 @@
+# Customer-supplied and potentially confidential source material
+*.pdf
+*.xls
+*.xlsx
+*.zip
+*.apk
+
+# Local audit artifacts
+tmp/
+
